@@ -1,11 +1,10 @@
-
-<!-- <div align="center">
+<div align="center">
 
 <img src="assets/hero.svg" width="100%" alt="Akash Pandian - Full Stack Developer" />
 
 </div>
 
-<div align="center"> -->
+<div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=akthingz&label=PROFILE%20VIEWS&color=0B84F3&style=for-the-badge)
 
