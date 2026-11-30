@@ -10,11 +10,6 @@
 
 </div> -->
 
----
-
-
----
-
 <h2 align="center">⚡ Languages & Technologies</h2>
 
 <div align="center">
