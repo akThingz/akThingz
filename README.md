@@ -1,8 +1,8 @@
-<div align="center">
+<!-- <div align="center">
 
 <img src="assets/hero.svg" width="100%" alt="Akash Pandian - Full Stack Developer" />
 
-</div>
+</div> -->
 
 <!-- <div align="center">
 
@@ -12,31 +12,6 @@
 
 ---
 
-<!-- <table border="0" width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<h3>🏆 GitHub Achievements</h3>
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-<img src="https://github-profile-trophy.vercel.app/?username=akthingz&theme=algolia&no-frame=true&no-bg=true&row=2&column=3" width="100%" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>👨‍💻 About Me</h3>
-
-- 🔭 Building **AI Shift Tracker**
-- 🌱 Learning **React, Node.js & LLMs**
-- 👯 Open to **AI & open-source projects**
-- 💬 Ask me about **Full-stack, APIs & AI**
-- 📫 **akuakash2017@gmail.com**
-- ⚡ Code, and I still debug both the same way 😉
-
-</td>
-</tr>
-</table> -->
 
 ---
 
@@ -85,6 +60,32 @@ Employee management platform with geofencing, facial recognition, QR attendance,
 </tr>
 </table>
 
+---
+<table border="0" width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏆 GitHub Achievements</h3>
+
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+<img src="https://github-profile-trophy.vercel.app/?username=akthingz&theme=algolia&no-frame=true&no-bg=true&row=2&column=3" width="100%" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>👨‍💻 About Me</h3>
+
+- 🔭 Building **AI Shift Tracker**
+- 🌱 Learning **React, Node.js & LLMs**
+- 👯 Open to **AI & open-source projects**
+- 💬 Ask me about **Full-stack, APIs & AI**
+- 📫 **akuakash2017@gmail.com**
+- ⚡ Code, and I still debug both the same way 😉
+
+</td>
+</tr>
+</table>
 ---
 
 <h2 align="center">📊 GitHub Analytics</h2>
