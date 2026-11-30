@@ -4,15 +4,15 @@
 
 </div>
 
-<div align="center">
+<!-- <div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=akthingz&label=PROFILE%20VIEWS&color=0B84F3&style=for-the-badge)
 
-</div>
+</div> -->
 
 ---
 
-<table border="0" width="100%">
+<!-- <table border="0" width="100%">
 <tr>
 <td width="50%" valign="top">
 
@@ -36,7 +36,7 @@
 
 </td>
 </tr>
-</table>
+</table> -->
 
 ---
 
